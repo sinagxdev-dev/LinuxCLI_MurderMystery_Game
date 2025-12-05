@@ -1,0 +1,62 @@
+---- PROLOGUE ----
+
+The Evershire family hosts their annual winter gala at their ancestral mansion perched on the cliffs of Evershire Bay.
+Guests enjoy classical music, wine, and polite conversation… until a deafening scream echoes through the halls.
+
+Reave Evershire, the brilliant yet notoriously spoiled son, is found dead in his bedroom.
+He collapsed over his desk with a shattered glass of wine beside him.
+The room is locked from the inside, windows sealed, and there are no signs of struggle.
+
+---- INSTRUCTIONS ----
+
+Investigate Reave’s bedroom and the surrounding areas.
+
+Examine all objects: desk, wine glass, windows, and hidden corners.
+
+Read all available files to determine whether Reave’s death was accidental or deliberate.
+
+Use takenotes.txt to record clues, letters, or observations you find throughout each level. These notes may be critical for solving later puzzles or deciphering passwords.
+
+Pay attention to subtle hints in the environment, messages, or file fragments; some may mislead, others are essential.
+
+---- COMMANDS ----
+
+* cat <filename> – View the contents of a file.
+
+* ls -F – List files and directories in the current location.
+
+* vim <filename> or nano <filename> – Edit or add notes in a file.
+
+* ls -la – View all files, including hidden ones.
+
+* cd <directory> , cd .. , cd - – Navigate directories.
+
+* xdg-open <filename> – Open images or other media files.
+
+* bash ./proceed.sh – Enter the password for the preceding level to unlock the next area.
+
+* takeNotes.txt – Use this file to record clues, letters, or important observations. This is your reference for cross-checking evidence across levels.
+
+!!! THE PASSWORD IS ALWAYS CAPSLOCK !!!
+
+------------------------------------------------------------------------------------------
+
+🎮 Instructions for the "Murder Mystery" Game Files
+
+1️⃣ Setup Location (Crucial!)
+To ensure the game levels and scripts work correctly, please move the entire set of zipped files to your Desktop or create a new dedicated directory (folder) to hold all the game materials.
+
+2️⃣ Extracting Level 1 (The Initial Step)
+- Level 1 Password: The level_1.zip file has NO PASSWORD.
+
+- Extraction Command: Unzip the file using the following command (or your preferred extraction tool):
+unzip level_1.zip
+
+- Directory Correction (Important!): By default, some tools might create a structure like level_1/level_1. This is incorrect. The final, unzipped directory containing all the files for the first level should simply be named level_1 and should be a direct child of your setup location (Desktop or dedicated folder).
+
+		- If you get a nested folder (e.g., Level_1/Level_1), please move the inner Level_1 folder one level up and delete the empty outer folder.
+
+3️⃣ Accessing Subsequent Levels
+The files for level_2.zip through level_5.zip are LOCKED (password-protected).
+
+You must successfully complete the current level to find the password required to unlock and continue to the next level.
